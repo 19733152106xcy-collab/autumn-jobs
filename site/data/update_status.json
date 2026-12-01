@@ -1,7 +1,7 @@
 {
-  "updated_date": "2026-11-30",
-  "active_jobs": 177,
-  "today_added": 1,
+  "updated_date": "2026-12-01",
+  "active_jobs": 175,
+  "today_added": 0,
   "source_counts": {
     "cadg": {
       "discovered": 0,
@@ -54,9 +54,9 @@
       "excluded": 278
     },
     "guopinleida": {
-      "discovered": 7568,
-      "included": 158,
-      "excluded": 7410
+      "discovered": 7575,
+      "included": 156,
+      "excluded": 7419
     },
     "gankinterview": {
       "discovered": 0,

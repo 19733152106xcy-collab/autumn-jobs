@@ -1,5 +1,5 @@
 {
-  "updated_date": "2026-11-30",
+  "updated_date": "2026-12-01",
   "jobs": [
     {
       "fingerprint": "688b2248ee318f3722e363604bd12bf1e1ab7a022dc1a80904dc0a021db91264",
@@ -5794,69 +5794,6 @@
       ]
     },
     {
-      "fingerprint": "1e58e296cfd48b9284c753b15e78a8e52afe26a3417ac7f227f3efc761325df9",
-      "company": "亿滋",
-      "title": "亿滋2027届Taste The Future管培生校园招聘正式启动！",
-      "location": [
-        "上海",
-        "北京",
-        "南京",
-        "南宁",
-        "合肥",
-        "大连",
-        "广州",
-        "成都",
-        "昆明",
-        "杭州",
-        "武汉",
-        "济南",
-        "苏州",
-        "西安",
-        "贵阳",
-        "郑州",
-        "重庆",
-        "青岛"
-      ],
-      "deadline": "2026-11-30",
-      "publish_date": "2026-09-08",
-      "first_seen": "2026-10-10",
-      "category": "管培生",
-      "match_level": "C",
-      "apply_url": "https://www.moseeker.com/positions/index/cid/157?candidateSource=1&custom=9809",
-      "detail_url": "https://mp.weixin.qq.com/s/oqL6AUuG5v7dhMcWXPqlcg",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "other",
-      "priority_rank": 3,
-      "priority_label": "跨行尝试",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 67,
-      "score_breakdown": {
-        "compensation_platform": 36,
-        "interview_probability": 9,
-        "ability_match": 11,
-        "growth": 10,
-        "application_cost": 1
-      },
-      "salary_band": "A",
-      "salary_basis": "估算",
-      "score_confidence": "中",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "头部外企平台估算"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "待遇为公司层级估算",
-        "投递信息仍待核验"
-      ]
-    },
-    {
       "fingerprint": "fd600ba1461251cd5e61b0826394868fe83c5a979e062c9286c4f737bcd45fb8",
       "company": "中铁大桥院",
       "title": "中铁大桥院2027届校园招聘正式启动！",
@@ -7331,54 +7268,6 @@
       ],
       "score_risks": [
         "学历、届别或专业信息不完整",
-        "待遇为公司层级估算",
-        "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "10568afb4864725b3bc4983d010d7acac5958cb2ad311de3cf9c85af617cafb3",
-      "company": "昂跑",
-      "title": "On昂跑 2027零售管培生正式启动！",
-      "location": [
-        "上海",
-        "北京",
-        "广州",
-        "香港"
-      ],
-      "deadline": "2026-11-30",
-      "publish_date": "2026-09-14",
-      "first_seen": "2026-09-30",
-      "category": "不限专业优质岗",
-      "match_level": "C",
-      "apply_url": "@简章内扫小程序码投递",
-      "detail_url": "https://mp.weixin.qq.com/s/vlSAEo38Saz3WiuQ_SfSTg",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "other",
-      "priority_rank": 3,
-      "priority_label": "跨行尝试",
-      "status": "active",
-      "eligibility_status": "eligible",
-      "eligibility_label": "可投",
-      "score_total": 73,
-      "score_breakdown": {
-        "compensation_platform": 36,
-        "interview_probability": 14,
-        "ability_match": 11,
-        "growth": 10,
-        "application_cost": 2
-      },
-      "salary_band": "A",
-      "salary_basis": "估算",
-      "score_confidence": "中",
-      "score_summary": "综合条件尚可，值得安排投递",
-      "score_strengths": [
-        "头部外企平台估算"
-      ],
-      "score_risks": [
         "待遇为公司层级估算",
         "投递信息仍待核验"
       ]
