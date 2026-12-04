@@ -2,49 +2,278 @@
   "updated_date": "2026-12-04",
   "jobs": [
     {
-      "fingerprint": "a9dbc8f56d33dc05c0f06d9c52c8434aed92c6815907f80ff9f4e37a4dfc0d2e",
-      "company": "中国电子工程设计院",
-      "title": "建筑设计师",
+      "fingerprint": "f984b6cf10b2db929f47d4ab8f18ac98cfd5eb94ced7f932fc13664f494af3ed",
+      "company": "陕西交控",
+      "title": "陕西交控集团2027年校园招聘公告",
       "location": [
-        "北京海淀区"
+        "全国、海外、榆林、汉中"
       ],
-      "deadline": null,
-      "publish_date": "2026-09-04",
+      "deadline": "2026-12-20",
+      "publish_date": "2026-12-01",
       "first_seen": "2026-12-04",
-      "category": "建筑设计",
+      "category": "城乡规划",
       "match_level": "A",
-      "apply_url": null,
-      "detail_url": "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24315&zpxxId=124872",
-      "source_type": "university",
-      "verification_status": "verified",
-      "source_name": "北京建筑大学就业网",
+      "apply_url": "https://shxjkjt.zhiye.com/campus/jobs",
+      "detail_url": "https://mp.weixin.qq.com/s/O8EjWXkr1L23vPlE65kt6w",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
       "official_apply_url": null,
       "opportunity_type": "full_time",
       "job_group": "architecture",
-      "priority_rank": 1,
-      "priority_label": "优先投",
+      "priority_rank": 2,
+      "priority_label": "值得投",
       "status": "active",
       "eligibility_status": "needs_confirmation",
       "eligibility_label": "需确认",
-      "score_total": 69,
+      "score_total": 66,
       "score_breakdown": {
         "compensation_platform": 22,
-        "interview_probability": 19,
+        "interview_probability": 17,
         "ability_match": 20,
         "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "48302303a81fdedb7ca0e9beeff007818f8a3c11d62273b833cef5a305a8bd0f",
+      "company": "泰康之家",
+      "title": "泰康之家27届校招｜不动产板块岗位火热招聘中",
+      "location": [
+        "北京、南通、深圳、成都、全国"
+      ],
+      "deadline": null,
+      "publish_date": "2026-11-27",
+      "first_seen": "2026-12-04",
+      "category": "建筑设计",
+      "match_level": "A",
+      "apply_url": "https://jobtaikang.zhiye.com/jobs?activityGuid=9d0f2ced-807c-4323-9bc2-c5b4a8502987",
+      "detail_url": "https://mp.weixin.qq.com/s/t2TEmoiyoLrU62N1OL1jFg",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 66,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "06e765238d7486ee16b253e602ebf911703c657be2e26442407fe3c69debf915",
+      "company": "招商银行合肥分行",
+      "title": "招商银行合肥分行2027寒假实习生招募公告",
+      "location": [
+        "鞍山、合肥、芜湖、淮南、马鞍山、淮北、安庆、六安"
+      ],
+      "deadline": "2026-12-29",
+      "publish_date": "2026-12-01",
+      "first_seen": "2026-12-04",
+      "category": "不限专业优质岗",
+      "match_level": "C",
+      "apply_url": "https://career.cmbchina.com/positionlist/DF94FD6D-26D3-4A19-9E69-577C4BA1DE82",
+      "detail_url": "https://career.cmbchina.com/detail/school?id=FB56E170-FA40-4EA2-B98B-58940E49620A",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "internship",
+      "job_group": "other",
+      "priority_rank": 3,
+      "priority_label": "跨行尝试",
+      "status": "active",
+      "eligibility_status": "eligible",
+      "eligibility_label": "可投",
+      "score_total": 50,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 10,
+        "ability_match": 11,
+        "growth": 5,
         "application_cost": 2
       },
       "salary_band": "待确认",
       "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "可作为补充机会，先核验关键信息",
+      "score_strengths": [],
+      "score_risks": [
+        "公司与待遇信息不足",
+        "投递信息仍待核验",
+        "实习岗位，需确认转正机会"
+      ]
+    },
+    {
+      "fingerprint": "a75094b1cff56e02005640fdc0fe058830b15e01a0899dae09efa7392e09f5b8",
+      "company": "广东省建筑设计研究院集团",
+      "title": "广东省建筑设计研究院集团股份有限公司及旗下清远规划院公开招聘公告",
+      "location": [
+        "武汉、长沙、广州、深圳、湛江、重庆、全国"
+      ],
+      "deadline": null,
+      "publish_date": "2026-10-27",
+      "first_seen": "2026-12-04",
+      "category": "建筑设计",
+      "match_level": "A",
+      "apply_url": "https://gdadri.zhiye.com/campus/jobs",
+      "detail_url": "https://www.gdhjtz.com/CompanyNews/info.aspx?itemid=2308&sessionid=",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 79,
+      "score_breakdown": {
+        "compensation_platform": 33,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 8,
+        "application_cost": 1
+      },
+      "salary_band": "B",
+      "salary_basis": "估算",
       "score_confidence": "中",
       "score_summary": "信息尚不完整，先核验资格与待遇再投递",
       "score_strengths": [
-        "专业与设计院实习经历直接匹配",
-        "招聘来源已核验"
+        "头部建筑设计平台估算",
+        "专业与设计院实习经历直接匹配"
       ],
       "score_risks": [
         "学历、届别或专业信息不完整",
-        "公司与待遇信息不足"
+        "待遇为公司层级估算",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "b9f653162a56e33722ad815bd01a863e41ccbb3494108710ea35a3a00eb00469",
+      "company": "云南南方地勘工程",
+      "title": "云南南方地勘工程有限公司2027年校园招聘简章",
+      "location": [
+        "昆明、保山、丽江、普洱、临沧、大理"
+      ],
+      "deadline": "2027-03-30",
+      "publish_date": "2026-12-01",
+      "first_seen": "2026-12-04",
+      "category": "城乡规划",
+      "match_level": "A",
+      "apply_url": "https://f.wps.cn/ksform/w/write/k04mzzqB",
+      "detail_url": "https://mp.weixin.qq.com/s/3rTEtq-dj8a-0vv6y7_ptA",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 66,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "13881c0dfb0cbddc43b44db158f3a8526019f9d4e4726ff5ad6eb7646d906835",
+      "company": "中能建城市投资发展",
+      "title": "中国能建城市发展公司2027校园招聘通道开启",
+      "location": [
+        "北京、上海、深圳、全国"
+      ],
+      "deadline": null,
+      "publish_date": "2026-12-01",
+      "first_seen": "2026-12-04",
+      "category": "城乡规划",
+      "match_level": "A",
+      "apply_url": "https://www.iguopin.com/company/jobs?id=10685404580089071",
+      "detail_url": "https://mp.weixin.qq.com/s/69bgnesLxApgWCJV3vDDmQ",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 66,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
       ]
     },
     {
@@ -1423,52 +1652,6 @@
       "score_risks": [
         "学历、届别或专业信息不完整",
         "待遇为公司层级估算",
-        "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "a1eed7ee90fac418d9066e9d9114a328c76de2bca69e36dc35fd1544f28214f5",
-      "company": "中工国际",
-      "title": "中工国际2027届校园招聘正式启动",
-      "location": [
-        "北京、南京、海外"
-      ],
-      "deadline": null,
-      "publish_date": "2026-11-08",
-      "first_seen": "2026-11-20",
-      "category": "建筑设计",
-      "match_level": "A",
-      "apply_url": "https://wecruit.hotjob.cn/SU64b4cfe82f9d24760ae8b80c/pb/school.html?orgCode=0%2F1298",
-      "detail_url": "https://mp.weixin.qq.com/s/pFjLeP6yZR95Dim2_4q-uw",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "architecture",
-      "priority_rank": 2,
-      "priority_label": "值得投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 66,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 17,
-        "ability_match": 20,
-        "growth": 6,
-        "application_cost": 1
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "专业与设计院实习经历直接匹配"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "公司与待遇信息不足",
         "投递信息仍待核验"
       ]
     },
