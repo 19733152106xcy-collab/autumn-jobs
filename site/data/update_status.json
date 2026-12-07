@@ -1,12 +1,17 @@
 {
-  "updated_date": "2026-12-04",
-  "active_jobs": 177,
-  "today_added": 6,
+  "updated_date": "2026-12-07",
+  "active_jobs": 176,
+  "today_added": 0,
   "source_counts": {
     "cadg": {
       "discovered": 0,
       "included": 0,
       "excluded": 0
+    },
+    "brdr": {
+      "discovered": 3,
+      "included": 0,
+      "excluded": 3
     },
     "ccdc": {
       "discovered": 4,
@@ -44,14 +49,14 @@
       "excluded": 37
     },
     "bucea": {
-      "discovered": 254,
-      "included": 9,
-      "excluded": 245
+      "discovered": 236,
+      "included": 8,
+      "excluded": 228
     },
     "guopinleida": {
-      "discovered": 7812,
+      "discovered": 7814,
       "included": 159,
-      "excluded": 7653
+      "excluded": 7655
     }
   }
 }
