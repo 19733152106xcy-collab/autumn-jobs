@@ -1,5 +1,5 @@
 {
-  "updated_date": "2026-12-07",
+  "updated_date": "2026-12-08",
   "jobs": [
     {
       "fingerprint": "f984b6cf10b2db929f47d4ab8f18ac98cfd5eb94ced7f932fc13664f494af3ed",
@@ -7640,52 +7640,6 @@
       ],
       "score_risks": [
         "待遇为公司层级估算",
-        "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "02ab2b61977ead3975cf3e0457205eaff50e66493af157b4f194ea4eb6fa7506",
-      "company": "特斯拉",
-      "title": "特斯拉2027校园招聘正式启动",
-      "location": [
-        "上海",
-        "全国",
-        "北京"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-15",
-      "first_seen": "2026-09-29",
-      "category": "不限专业优质岗",
-      "match_level": "C",
-      "apply_url": "https://app.mokahr.com/campus-recruitment/tesla/41460",
-      "detail_url": "https://mp.weixin.qq.com/s/2cFd4bAQmV7iTSmHvtf-vg",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "other",
-      "priority_rank": 3,
-      "priority_label": "跨行尝试",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 49,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 9,
-        "ability_match": 11,
-        "growth": 6,
-        "application_cost": 1
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "公司与待遇信息不足",
         "投递信息仍待核验"
       ]
     },
