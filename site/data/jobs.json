@@ -1,6 +1,98 @@
 {
-  "updated_date": "2026-12-08",
+  "updated_date": "2026-12-10",
   "jobs": [
+    {
+      "fingerprint": "a1eed7ee90fac418d9066e9d9114a328c76de2bca69e36dc35fd1544f28214f5",
+      "company": "中工国际",
+      "title": "中工国际2027届校园招聘正式启动",
+      "location": [
+        "北京、南京、海外"
+      ],
+      "deadline": null,
+      "publish_date": "2026-11-08",
+      "first_seen": "2026-12-10",
+      "category": "建筑设计",
+      "match_level": "A",
+      "apply_url": "https://wecruit.hotjob.cn/SU64b4cfe82f9d24760ae8b80c/pb/school.html?orgCode=0%2F1298",
+      "detail_url": "https://mp.weixin.qq.com/s/pFjLeP6yZR95Dim2_4q-uw",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 66,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "fd43e5f0d26d4ecd953635d1bd8d167f50a5968300f29a675154c04d81f2a20d",
+      "company": "中国建科",
+      "title": "中国建科2027届校园招聘正式启动",
+      "location": [
+        "北京、天津、深圳、全国"
+      ],
+      "deadline": null,
+      "publish_date": "2026-12-08",
+      "first_seen": "2026-12-10",
+      "category": "建筑设计",
+      "match_level": "A",
+      "apply_url": "https://www.iguopin.com/company/sub/jobs?id=10685293298026381",
+      "detail_url": "https://mp.weixin.qq.com/s/glczsr3qLZntxYCkPPdysg",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 66,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
     {
       "fingerprint": "f984b6cf10b2db929f47d4ab8f18ac98cfd5eb94ced7f932fc13664f494af3ed",
       "company": "陕西交控",
@@ -274,53 +366,6 @@
         "学历、届别或专业信息不完整",
         "公司与待遇信息不足",
         "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "688b2248ee318f3722e363604bd12bf1e1ab7a022dc1a80904dc0a021db91264",
-      "company": "湖北省电力规划设计研究院",
-      "title": "湖北省电力规划设计研究院2027届“启明星计划”实习生招聘",
-      "location": [
-        "武汉"
-      ],
-      "deadline": null,
-      "publish_date": "2026-06-15",
-      "first_seen": "2026-11-30",
-      "category": "城乡规划",
-      "match_level": "A",
-      "apply_url": "https://app.mokahr.com/campus-recruitment/hbpower/95447?locale=zh-CN",
-      "detail_url": "https://mp.weixin.qq.com/s/uq6ZLhtpFNyim08q612TQA",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "internship",
-      "job_group": "architecture",
-      "priority_rank": 2,
-      "priority_label": "值得投",
-      "status": "active",
-      "eligibility_status": "eligible",
-      "eligibility_label": "可投",
-      "score_total": 76,
-      "score_breakdown": {
-        "compensation_platform": 29,
-        "interview_probability": 18,
-        "ability_match": 20,
-        "growth": 7,
-        "application_cost": 2
-      },
-      "salary_band": "B",
-      "salary_basis": "估算",
-      "score_confidence": "中",
-      "score_summary": "综合条件尚可，值得安排投递",
-      "score_strengths": [
-        "央国企工程平台估算",
-        "专业与设计院实习经历直接匹配"
-      ],
-      "score_risks": [
-        "待遇为公司层级估算",
-        "投递信息仍待核验",
-        "实习岗位，需确认转正机会"
       ]
     },
     {
@@ -8376,53 +8421,6 @@
       ]
     },
     {
-      "fingerprint": "e7e91a3b4cce91c6645a06c47a8b3ba0822b8c716960079438e6ceb921beb2cb",
-      "company": "基准方中建筑设计股份有限公司北京分公司",
-      "title": "基准方中2027届校园招聘",
-      "location": [
-        "北京朝阳区"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-10",
-      "first_seen": "2026-09-17",
-      "category": "建筑设计",
-      "match_level": "A",
-      "apply_url": null,
-      "detail_url": "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24366&zpxxId=124946",
-      "source_type": "university",
-      "verification_status": "verified",
-      "source_name": "北京建筑大学就业网",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "architecture",
-      "priority_rank": 1,
-      "priority_label": "优先投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 78,
-      "score_breakdown": {
-        "compensation_platform": 29,
-        "interview_probability": 19,
-        "ability_match": 20,
-        "growth": 8,
-        "application_cost": 2
-      },
-      "salary_band": "B",
-      "salary_basis": "估算",
-      "score_confidence": "中",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "央国企工程平台估算",
-        "专业与设计院实习经历直接匹配",
-        "招聘来源已核验"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "待遇为公司层级估算"
-      ]
-    },
-    {
       "fingerprint": "7c967e597c8f79b768b48c3051228aa985e828f09b8a66404bcb371c13af3ac7",
       "company": "四川省建筑设计研究院",
       "title": "建筑设计师",
@@ -8436,52 +8434,6 @@
       "match_level": "A",
       "apply_url": null,
       "detail_url": "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24403&zpxxId=124996",
-      "source_type": "university",
-      "verification_status": "verified",
-      "source_name": "北京建筑大学就业网",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "architecture",
-      "priority_rank": 1,
-      "priority_label": "优先投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 69,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 19,
-        "ability_match": 20,
-        "growth": 6,
-        "application_cost": 2
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "中",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "专业与设计院实习经历直接匹配",
-        "招聘来源已核验"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "公司与待遇信息不足"
-      ]
-    },
-    {
-      "fingerprint": "ea0271c14e4c88aeafb87424a53d84350c42f0d5e68b4a26bc4f49e012a54f2a",
-      "company": "同圆设计集团",
-      "title": "建筑设计师",
-      "location": [
-        "山东省济南历下区"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-10",
-      "first_seen": "2026-09-17",
-      "category": "建筑设计",
-      "match_level": "A",
-      "apply_url": null,
-      "detail_url": "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24354&zpxxId=124947",
       "source_type": "university",
       "verification_status": "verified",
       "source_name": "北京建筑大学就业网",
