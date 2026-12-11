@@ -1,6 +1,279 @@
 {
-  "updated_date": "2026-12-10",
+  "updated_date": "2026-12-11",
   "jobs": [
+    {
+      "fingerprint": "61b849e2f4b34a103459b7ee8ea5c025d2d5d30942f7c22aab86ae14f17c0902",
+      "company": "航空工业规划总院",
+      "title": "航空工业规划总院2027届校园招聘正式启动",
+      "location": [
+        "北京、长沙"
+      ],
+      "deadline": null,
+      "publish_date": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "category": "建筑设计",
+      "match_level": "A",
+      "apply_url": "https://xiaoyuan.zhaopin.com/company/KA0120379207P90000003000?refcode=4444",
+      "detail_url": "https://mp.weixin.qq.com/s/3ULBwhnzUw1cyOsIwT3TcA",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 66,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "02ab2b61977ead3975cf3e0457205eaff50e66493af157b4f194ea4eb6fa7506",
+      "company": "特斯拉",
+      "title": "特斯拉2027校园招聘正式启动",
+      "location": [
+        "上海",
+        "全国",
+        "北京"
+      ],
+      "deadline": null,
+      "publish_date": "2026-09-15",
+      "first_seen": "2026-12-11",
+      "category": "不限专业优质岗",
+      "match_level": "C",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/tesla/41460",
+      "detail_url": "https://mp.weixin.qq.com/s/2cFd4bAQmV7iTSmHvtf-vg",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "other",
+      "priority_rank": 3,
+      "priority_label": "跨行尝试",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 49,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 9,
+        "ability_match": 11,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "688b2248ee318f3722e363604bd12bf1e1ab7a022dc1a80904dc0a021db91264",
+      "company": "湖北省电力规划设计研究院",
+      "title": "湖北省电力规划设计研究院2027届“启明星计划”实习生招聘",
+      "location": [
+        "武汉"
+      ],
+      "deadline": null,
+      "publish_date": "2026-06-15",
+      "first_seen": "2026-12-11",
+      "category": "城乡规划",
+      "match_level": "A",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/hbpower/95447?locale=zh-CN",
+      "detail_url": "https://mp.weixin.qq.com/s/uq6ZLhtpFNyim08q612TQA",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "internship",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "eligible",
+      "eligibility_label": "可投",
+      "score_total": 76,
+      "score_breakdown": {
+        "compensation_platform": 29,
+        "interview_probability": 18,
+        "ability_match": 20,
+        "growth": 7,
+        "application_cost": 2
+      },
+      "salary_band": "B",
+      "salary_basis": "估算",
+      "score_confidence": "中",
+      "score_summary": "综合条件尚可，值得安排投递",
+      "score_strengths": [
+        "央国企工程平台估算",
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "待遇为公司层级估算",
+        "投递信息仍待核验",
+        "实习岗位，需确认转正机会"
+      ]
+    },
+    {
+      "fingerprint": "c01228f654586b82b94136da0ac9e8508ef377d0371f7210f5a4919041549b1a",
+      "company": "江西省建科工程技术",
+      "title": "江西省建科工程技术有限公司2027年校园招聘调整简章",
+      "location": [
+        "全国、南昌"
+      ],
+      "deadline": "2027-01-30",
+      "publish_date": "2026-12-03",
+      "first_seen": "2026-12-11",
+      "category": "城乡规划",
+      "match_level": "A",
+      "apply_url": "邮箱投递：2991108293@qq.com（邮件主题、压缩文件统一命名为“校园招聘+岗位名称+姓名+院校”）",
+      "detail_url": "https://mp.weixin.qq.com/s/pVJtYIe59-mVoxOaFSlfhA?scene=1&click_id=2005751813",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 66,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "8afa5aac8838c99bcba10bcddf378639000258f2b7ba79b538dae5fa90efce63",
+      "company": "招商银行郑州分行",
+      "title": "招商银行郑州分行2027寒假实习生招募公告",
+      "location": [
+        "郑州、洛阳、安阳、许昌、南阳"
+      ],
+      "deadline": "2026-12-29",
+      "publish_date": "2026-12-08",
+      "first_seen": "2026-12-11",
+      "category": "不限专业优质岗",
+      "match_level": "C",
+      "apply_url": "https://career.cmbchina.com/positionlist/DF94FD6D-26D3-4A19-9E69-577C4BA1DE82",
+      "detail_url": "https://career.cmbchina.com/detail/school?id=B6900265-4B4C-4729-A8FA-A1ECFAD83BF8",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "internship",
+      "job_group": "other",
+      "priority_rank": 3,
+      "priority_label": "跨行尝试",
+      "status": "active",
+      "eligibility_status": "eligible",
+      "eligibility_label": "可投",
+      "score_total": 50,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 10,
+        "ability_match": 11,
+        "growth": 5,
+        "application_cost": 2
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "可作为补充机会，先核验关键信息",
+      "score_strengths": [],
+      "score_risks": [
+        "公司与待遇信息不足",
+        "投递信息仍待核验",
+        "实习岗位，需确认转正机会"
+      ]
+    },
+    {
+      "fingerprint": "62c9ab539a54cc9e8315b0908eaa8bcb01c2a8b9fbba14cc72d07f547cbb11f8",
+      "company": "招商银行兰州分行",
+      "title": "“梦工场”招商银行兰州分行2027寒假实习生招聘公告",
+      "location": [
+        "兰州"
+      ],
+      "deadline": "2026-12-29",
+      "publish_date": "2026-12-08",
+      "first_seen": "2026-12-11",
+      "category": "不限专业优质岗",
+      "match_level": "C",
+      "apply_url": "https://career.cmbchina.com/positionlist/DF94FD6D-26D3-4A19-9E69-577C4BA1DE82",
+      "detail_url": "https://career.cmbchina.com/detail/school?id=C6D35A06-8175-4E96-8D8F-B2D949844FFE",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "internship",
+      "job_group": "other",
+      "priority_rank": 3,
+      "priority_label": "跨行尝试",
+      "status": "active",
+      "eligibility_status": "eligible",
+      "eligibility_label": "可投",
+      "score_total": 50,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 10,
+        "ability_match": 11,
+        "growth": 5,
+        "application_cost": 2
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "可作为补充机会，先核验关键信息",
+      "score_strengths": [],
+      "score_risks": [
+        "公司与待遇信息不足",
+        "投递信息仍待核验",
+        "实习岗位，需确认转正机会"
+      ]
+    },
     {
       "fingerprint": "a1eed7ee90fac418d9066e9d9114a328c76de2bca69e36dc35fd1544f28214f5",
       "company": "中工国际",
@@ -8489,25 +8762,26 @@
       "priority_rank": 1,
       "priority_label": "优先投",
       "status": "active",
-      "eligibility_status": "eligible",
-      "eligibility_label": "可投",
-      "score_total": 75,
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 69,
       "score_breakdown": {
         "compensation_platform": 22,
-        "interview_probability": 24,
+        "interview_probability": 19,
         "ability_match": 20,
         "growth": 6,
-        "application_cost": 3
+        "application_cost": 2
       },
       "salary_band": "待确认",
       "salary_basis": "待确认",
       "score_confidence": "中",
-      "score_summary": "综合条件尚可，值得安排投递",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
       "score_strengths": [
         "专业与设计院实习经历直接匹配",
         "招聘来源已核验"
       ],
       "score_risks": [
+        "学历、届别或专业信息不完整",
         "公司与待遇信息不足"
       ]
     },
