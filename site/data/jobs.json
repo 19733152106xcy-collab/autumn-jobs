@@ -1,6 +1,52 @@
 {
-  "updated_date": "2026-12-13",
+  "updated_date": "2026-12-14",
   "jobs": [
+    {
+      "fingerprint": "03f44e3481790ce62b0d6d5f563b5941fa8a763a83c76cc6e045e8ef0c8d0b80",
+      "company": "腾讯智研",
+      "title": "腾讯智研科技2027校园招聘已开启",
+      "location": [
+        "北京、天津、邯郸、张家口、上海、南京、合肥、青岛、武汉、长沙、广州、深圳、清远、海口、重庆、成都、绵阳、贵阳、西安、银川"
+      ],
+      "deadline": null,
+      "publish_date": "2026-12-11",
+      "first_seen": "2026-12-14",
+      "category": "不限专业优质岗",
+      "match_level": "C",
+      "apply_url": "https://zhaotalent-zhiyan.ihr.tencent-cloud.com/campus/jobs",
+      "detail_url": "https://mp.weixin.qq.com/s/dm0ndZ6a6ZOjDZVbWXGHvw",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "other",
+      "priority_rank": 3,
+      "priority_label": "跨行尝试",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 67,
+      "score_breakdown": {
+        "compensation_platform": 36,
+        "interview_probability": 9,
+        "ability_match": 11,
+        "growth": 10,
+        "application_cost": 1
+      },
+      "salary_band": "A",
+      "salary_basis": "估算",
+      "score_confidence": "中",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "头部科技或金融平台估算"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "待遇为公司层级估算",
+        "投递信息仍待核验"
+      ]
+    },
     {
       "fingerprint": "9a5bbcbbcab78ed29f39eecc1810bdf028d184fe9c1f4367f918fc08dfa66a79",
       "company": "中国航天科工集团",
@@ -85,52 +131,6 @@
       "score_strengths": [
         "专业与设计院实习经历直接匹配"
       ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "公司与待遇信息不足",
-        "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "02ab2b61977ead3975cf3e0457205eaff50e66493af157b4f194ea4eb6fa7506",
-      "company": "特斯拉",
-      "title": "特斯拉2027校园招聘正式启动",
-      "location": [
-        "上海",
-        "全国",
-        "北京"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-15",
-      "first_seen": "2026-12-11",
-      "category": "不限专业优质岗",
-      "match_level": "C",
-      "apply_url": "https://app.mokahr.com/campus-recruitment/tesla/41460",
-      "detail_url": "https://mp.weixin.qq.com/s/2cFd4bAQmV7iTSmHvtf-vg",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "other",
-      "priority_rank": 3,
-      "priority_label": "跨行尝试",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 49,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 9,
-        "ability_match": 11,
-        "growth": 6,
-        "application_cost": 1
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [],
       "score_risks": [
         "学历、届别或专业信息不完整",
         "公司与待遇信息不足",
@@ -3065,53 +3065,6 @@
       "score_risks": [
         "学历、届别或专业信息不完整",
         "公司与待遇信息不足",
-        "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "8885673768df82211f83c544f19ee9bbdecf89152f964b8ae353620cc9133e19",
-      "company": "中国联合工程",
-      "title": "中国联合工程有限公司“薪火计划”27届实习生招聘公告（可转正）",
-      "location": [
-        "杭州"
-      ],
-      "deadline": null,
-      "publish_date": "2026-06-04",
-      "first_seen": "2026-10-27",
-      "category": "建筑设计",
-      "match_level": "A",
-      "apply_url": "https://chinacuc.zhiye.com/intern",
-      "detail_url": "https://mp.weixin.qq.com/s/dDDNWreYT9qovtK5HdvaSg",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "internship",
-      "job_group": "architecture",
-      "priority_rank": 2,
-      "priority_label": "值得投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 75,
-      "score_breakdown": {
-        "compensation_platform": 29,
-        "interview_probability": 17,
-        "ability_match": 20,
-        "growth": 8,
-        "application_cost": 1
-      },
-      "salary_band": "B",
-      "salary_basis": "估算",
-      "score_confidence": "中",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "央国企工程平台估算",
-        "专业与设计院实习经历直接匹配"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "待遇为公司层级估算",
         "投递信息仍待核验"
       ]
     },
@@ -8707,52 +8660,6 @@
       "match_level": "A",
       "apply_url": null,
       "detail_url": "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24403&zpxxId=124996",
-      "source_type": "university",
-      "verification_status": "verified",
-      "source_name": "北京建筑大学就业网",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "architecture",
-      "priority_rank": 1,
-      "priority_label": "优先投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 69,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 19,
-        "ability_match": 20,
-        "growth": 6,
-        "application_cost": 2
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "中",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "专业与设计院实习经历直接匹配",
-        "招聘来源已核验"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "公司与待遇信息不足"
-      ]
-    },
-    {
-      "fingerprint": "66fd294ee07f6b9a9da7220700202d3e302e93c0cdfd2399d736086b5e311fb4",
-      "company": "北京大象建筑设计",
-      "title": "初级建筑设计师",
-      "location": [
-        "北京海淀区"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-14",
-      "first_seen": "2026-09-17",
-      "category": "建筑设计",
-      "match_level": "A",
-      "apply_url": null,
-      "detail_url": "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24394&zpxxId=124980",
       "source_type": "university",
       "verification_status": "verified",
       "source_name": "北京建筑大学就业网",
