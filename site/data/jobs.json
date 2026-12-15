@@ -1,6 +1,99 @@
 {
-  "updated_date": "2026-12-14",
+  "updated_date": "2026-12-16",
   "jobs": [
+    {
+      "fingerprint": "02ab2b61977ead3975cf3e0457205eaff50e66493af157b4f194ea4eb6fa7506",
+      "company": "特斯拉",
+      "title": "特斯拉2027校园招聘正式启动",
+      "location": [
+        "上海",
+        "全国",
+        "北京"
+      ],
+      "deadline": null,
+      "publish_date": "2026-09-15",
+      "first_seen": "2026-12-16",
+      "category": "不限专业优质岗",
+      "match_level": "C",
+      "apply_url": "https://app.mokahr.com/campus-recruitment/tesla/41460",
+      "detail_url": "https://mp.weixin.qq.com/s/2cFd4bAQmV7iTSmHvtf-vg",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "full_time",
+      "job_group": "other",
+      "priority_rank": 3,
+      "priority_label": "跨行尝试",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 49,
+      "score_breakdown": {
+        "compensation_platform": 22,
+        "interview_probability": 9,
+        "ability_match": 11,
+        "growth": 6,
+        "application_cost": 1
+      },
+      "salary_band": "待确认",
+      "salary_basis": "待确认",
+      "score_confidence": "低",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "公司与待遇信息不足",
+        "投递信息仍待核验"
+      ]
+    },
+    {
+      "fingerprint": "8885673768df82211f83c544f19ee9bbdecf89152f964b8ae353620cc9133e19",
+      "company": "中国联合工程",
+      "title": "中国联合工程有限公司“薪火计划”27届实习生招聘公告（可转正）",
+      "location": [
+        "杭州"
+      ],
+      "deadline": null,
+      "publish_date": "2026-06-04",
+      "first_seen": "2026-12-16",
+      "category": "建筑设计",
+      "match_level": "A",
+      "apply_url": "https://chinacuc.zhiye.com/intern",
+      "detail_url": "https://mp.weixin.qq.com/s/dDDNWreYT9qovtK5HdvaSg",
+      "source_type": "job_board",
+      "verification_status": "pending",
+      "source_name": "国聘雷达",
+      "official_apply_url": null,
+      "opportunity_type": "internship",
+      "job_group": "architecture",
+      "priority_rank": 2,
+      "priority_label": "值得投",
+      "status": "active",
+      "eligibility_status": "needs_confirmation",
+      "eligibility_label": "需确认",
+      "score_total": 75,
+      "score_breakdown": {
+        "compensation_platform": 29,
+        "interview_probability": 17,
+        "ability_match": 20,
+        "growth": 8,
+        "application_cost": 1
+      },
+      "salary_band": "B",
+      "salary_basis": "估算",
+      "score_confidence": "中",
+      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+      "score_strengths": [
+        "央国企工程平台估算",
+        "专业与设计院实习经历直接匹配"
+      ],
+      "score_risks": [
+        "学历、届别或专业信息不完整",
+        "待遇为公司层级估算",
+        "投递信息仍待核验"
+      ]
+    },
     {
       "fingerprint": "03f44e3481790ce62b0d6d5f563b5941fa8a763a83c76cc6e045e8ef0c8d0b80",
       "company": "腾讯智研",
@@ -1301,52 +1394,6 @@
       "score_summary": "可作为补充机会，先核验关键信息",
       "score_strengths": [],
       "score_risks": [
-        "公司与待遇信息不足",
-        "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "bd5b292eca6e334232b5a119d98fdd282f4e7ba79ecf4eb64e1a1ff3684d6dad",
-      "company": "湖南省水利水电勘测设计规划研究总院",
-      "title": "湖南省水利水电勘测设计规划研究总院2027年度校园招聘",
-      "location": [
-        "长沙"
-      ],
-      "deadline": "2026-12-14",
-      "publish_date": "2026-11-13",
-      "first_seen": "2026-11-20",
-      "category": "建筑设计",
-      "match_level": "A",
-      "apply_url": "https://bsurl.cn/v2/OCppnmuM",
-      "detail_url": "https://mp.weixin.qq.com/s/MCrwAvkjg1OIm7IsZ8lPOQ",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "architecture",
-      "priority_rank": 2,
-      "priority_label": "值得投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 66,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 17,
-        "ability_match": 20,
-        "growth": 6,
-        "application_cost": 1
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "专业与设计院实习经历直接匹配"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
         "公司与待遇信息不足",
         "投递信息仍待核验"
       ]
@@ -3580,53 +3627,6 @@
       ]
     },
     {
-      "fingerprint": "af284ccd81551632128d8b7e815c63d06417d927ad9a17709e31860ea111d963",
-      "company": "卡旺卡",
-      "title": "卡旺卡 2027 届校园招聘启动",
-      "location": [
-        "南京",
-        "合肥"
-      ],
-      "deadline": null,
-      "publish_date": "2026-08-09",
-      "first_seen": "2026-10-23",
-      "category": "城乡规划",
-      "match_level": "A",
-      "apply_url": "https://comewonka.zhiye.com/campus/jobs",
-      "detail_url": "https://comewonka.zhiye.com/campus",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "architecture",
-      "priority_rank": 2,
-      "priority_label": "值得投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 66,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 17,
-        "ability_match": 20,
-        "growth": 6,
-        "application_cost": 1
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "专业与设计院实习经历直接匹配"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "公司与待遇信息不足",
-        "投递信息仍待核验"
-      ]
-    },
-    {
       "fingerprint": "bc5071f3a881ee60606808cbfe6abf088ab3cf7a34b6ab7c9dffde2556daec12",
       "company": "中国能建西北院",
       "title": "中国能建西北院2027届秋季校园招聘正式启动",
@@ -5340,51 +5340,6 @@
       ]
     },
     {
-      "fingerprint": "40f8a921056004ee71d1921b16cec6a4496a307e648da0a1f46f0a8435048d83",
-      "company": "网易",
-      "title": "网易2027届「星火计划」HR培训生招聘正式开启！",
-      "location": [
-        "上海",
-        "广州",
-        "杭州"
-      ],
-      "deadline": null,
-      "publish_date": "2026-08-13",
-      "first_seen": "2026-10-13",
-      "category": "不限专业优质岗",
-      "match_level": "C",
-      "apply_url": "https://campus.163.com/app/detail/index?id=4788&projectId=103",
-      "detail_url": "https://mp.weixin.qq.com/s/p2S5pVjN7Dg3VSVFrVJftA",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "other",
-      "priority_rank": 3,
-      "priority_label": "跨行尝试",
-      "status": "active",
-      "eligibility_status": "eligible",
-      "eligibility_label": "可投",
-      "score_total": 55,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 14,
-        "ability_match": 11,
-        "growth": 6,
-        "application_cost": 2
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "可作为补充机会，先核验关键信息",
-      "score_strengths": [],
-      "score_risks": [
-        "公司与待遇信息不足",
-        "投递信息仍待核验"
-      ]
-    },
-    {
       "fingerprint": "20d8d940776f556224f5fce000dcedf0c0768de79cbad24755347f3200033b1c",
       "company": "绿都智慧服务",
       "title": "绿都智慧服务2027届校园招聘正式启动",
@@ -6828,56 +6783,6 @@
       ]
     },
     {
-      "fingerprint": "cadc9f7c83b817e6362ab23319e390a0ecfed05e092ad379e873a2eb35cfffc9",
-      "company": "百济神州",
-      "title": "百济神州2027校园招聘正式启动！",
-      "location": [
-        "上海",
-        "北京",
-        "广州",
-        "武汉",
-        "苏州"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-13",
-      "first_seen": "2026-10-09",
-      "category": "不限专业优质岗",
-      "match_level": "C",
-      "apply_url": "https://app.mokahr.com/campus-recruitment/beigene/98935?sourceToken=d87ca3d3bf9b46d541eda4f0fe866900",
-      "detail_url": "https://mp.weixin.qq.com/s/_ueb-3sQl9jaUAfaZ97IwA",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "other",
-      "priority_rank": 3,
-      "priority_label": "跨行尝试",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 67,
-      "score_breakdown": {
-        "compensation_platform": 36,
-        "interview_probability": 9,
-        "ability_match": 11,
-        "growth": 10,
-        "application_cost": 1
-      },
-      "salary_band": "A",
-      "salary_basis": "估算",
-      "score_confidence": "中",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "头部外企平台估算"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "待遇为公司层级估算",
-        "投递信息仍待核验"
-      ]
-    },
-    {
       "fingerprint": "a327066dc592d5a4381cf4d7b5418cee04561c035d7bb55fc7a6d918b8b5e08d",
       "company": "清华大学建筑设计研究院",
       "title": "规划设计师（2027校园招聘）",
@@ -7586,52 +7491,6 @@
       ]
     },
     {
-      "fingerprint": "705ebec1f0bdaa0ac57a6deef6df7a60675cbcff4f6e60ebf364ebed971807ed",
-      "company": "浙江省建设投资集团",
-      "title": "浙建集团启动2027届校园招聘",
-      "location": [
-        "杭州"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-14",
-      "first_seen": "2026-09-30",
-      "category": "城市更新",
-      "match_level": "A",
-      "apply_url": "https://hr.cnzgc.com/Mobile/application/resumeAddIndex.html?api=https%3A%2F%2Fhr.cnzgc.com%2F&hr=https%3A%2F%2Fhr.cnzgc.com%2F&key=qqkD%2FoIe3Mw%2FuT146bSltw%3D%3D",
-      "detail_url": "https://mp.weixin.qq.com/s/IMHeNbaBbJ8rxPcHiuDOUA?scene=1&click_id=1073706048",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "architecture",
-      "priority_rank": 2,
-      "priority_label": "值得投",
-      "status": "active",
-      "eligibility_status": "needs_confirmation",
-      "eligibility_label": "需确认",
-      "score_total": 66,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 17,
-        "ability_match": 20,
-        "growth": 6,
-        "application_cost": 1
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-      "score_strengths": [
-        "专业与设计院实习经历直接匹配"
-      ],
-      "score_risks": [
-        "学历、届别或专业信息不完整",
-        "公司与待遇信息不足",
-        "投递信息仍待核验"
-      ]
-    },
-    {
       "fingerprint": "a81296bed97369f5ed44661bdab4976db09b919d75e020cdce83fa18e8f03b22",
       "company": "李锦记",
       "title": "李锦记酱料中国区2027年校园招聘正式启动",
@@ -8102,52 +7961,6 @@
       ],
       "score_risks": [
         "学历、届别或专业信息不完整",
-        "公司与待遇信息不足",
-        "投递信息仍待核验"
-      ]
-    },
-    {
-      "fingerprint": "cf18dc4f9b8d3af291156b23cc6c952304264d1a678fd122da78df6f01fb61b3",
-      "company": "玻色量子",
-      "title": "玻色量子2027届校招",
-      "location": [
-        "上海",
-        "北京",
-        "成都",
-        "深圳"
-      ],
-      "deadline": null,
-      "publish_date": "2026-09-14",
-      "first_seen": "2026-09-24",
-      "category": "不限专业优质岗",
-      "match_level": "C",
-      "apply_url": "https://app.mokahr.com/campus-recruitment/boseq/140969?locale=zh-CN",
-      "detail_url": "https://mp.weixin.qq.com/s/lhLPLyoC6saqV-Q8VKgE_A",
-      "source_type": "job_board",
-      "verification_status": "pending",
-      "source_name": "国聘雷达",
-      "official_apply_url": null,
-      "opportunity_type": "full_time",
-      "job_group": "other",
-      "priority_rank": 3,
-      "priority_label": "跨行尝试",
-      "status": "active",
-      "eligibility_status": "eligible",
-      "eligibility_label": "可投",
-      "score_total": 55,
-      "score_breakdown": {
-        "compensation_platform": 22,
-        "interview_probability": 14,
-        "ability_match": 11,
-        "growth": 6,
-        "application_cost": 2
-      },
-      "salary_band": "待确认",
-      "salary_basis": "待确认",
-      "score_confidence": "低",
-      "score_summary": "可作为补充机会，先核验关键信息",
-      "score_strengths": [],
-      "score_risks": [
         "公司与待遇信息不足",
         "投递信息仍待核验"
       ]
