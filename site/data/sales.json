@@ -2751,8 +2751,8 @@
       "sources": [
         "https://mp.weixin.qq.com/s/vguBvqFzissctmlkWAtj0A",
         "https://mp.weixin.qq.com/s/maKWPfg7z7Lao-2nxwnOTw",
-        "https://mp.weixin.qq.com/s/tLkutl3nt3zPZguwvUUgqg",
-        "https://mp.weixin.qq.com/s/5MN_MpJMIDh9EXqwMijqDw"
+        "https://mp.weixin.qq.com/s/5MN_MpJMIDh9EXqwMijqDw",
+        "https://mp.weixin.qq.com/s/tLkutl3nt3zPZguwvUUgqg"
       ],
       "search_url": "https://www.bing.com/search?q=%E7%94%A8%E5%8F%8B%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
     },
@@ -2965,7 +2965,7 @@
       "job_count": 0,
       "lead_count": 0,
       "checked_date": "2026-12-16",
-      "status": "发现校招，但未发现匹配销售岗",
+      "status": "配置来源暂未发现，非断言没有招聘",
       "sources": [
         "https://mp.weixin.qq.com/s/FoWwHfRQandVyS6rQYsWrA"
       ],
@@ -3087,11 +3087,11 @@
       "checked_date": "2026-12-16",
       "status": "已找到销售岗位",
       "sources": [
+        "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24452&zpxxId=125043",
+        "https://job.bucea.edu.cn/front/zwxx.jspa?xqzwId=24451&zpxxId=125043",
         "https://mp.weixin.qq.com/s/FCRcfbY8jfOPwjH97SJAzg",
         "https://mp.weixin.qq.com/s/tBepcnSahMW3uXUsBn013g",
-        "https://mp.weixin.qq.com/s/vlVqsy66a2BhGOjOB_T5Mg",
-        "https://mp.weixin.qq.com/s/nPzlYw0EVLY9Kq1-NuLZFA",
-        "http://mp.weixin.qq.com/s?__biz=MjM5MzQzNTc1MA==&mid=2650845311&idx=1&sn=2b2e6c945c2d7ff2163d831673b6a41e&chksm=bd6309768a1480607cdb9d3c40d140ed163ad50bcc08ad69c654dbca9fa16a1d2b85eaf99e0a#rd"
+        "https://mp.weixin.qq.com/s/vlVqsy66a2BhGOjOB_T5Mg"
       ],
       "search_url": "https://www.bing.com/search?q=%E6%B7%B1%E4%BF%A1%E6%9C%8D%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
     },
@@ -3103,9 +3103,9 @@
       "checked_date": "2026-12-16",
       "status": "已找到销售岗位",
       "sources": [
+        "https://mp.weixin.qq.com/s/efoNAJmRvKo3Mrt6czMIYw",
         "https://mp.weixin.qq.com/s/BficbYNO6qKVAE0UmowZcA",
-        "https://campus.qianxin.com/campus/jobSearch",
-        "https://mp.weixin.qq.com/s/efoNAJmRvKo3Mrt6czMIYw"
+        "https://campus.qianxin.com/campus/jobSearch"
       ],
       "search_url": "https://www.bing.com/search?q=%E5%A5%87%E5%AE%89%E4%BF%A1%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
     },
@@ -3262,6 +3262,7 @@
       "checked_date": "2026-12-16",
       "status": "发现校招，但未发现匹配销售岗",
       "sources": [
+        "https://mp.weixin.qq.com/s/0IHJk2TIWawx4D6wSBQk1A",
         "https://mp.weixin.qq.com/s/B5EIPUJg8mGM2dJZXxdQyw"
       ],
       "search_url": "https://www.bing.com/search?q=%E6%96%B0%E6%97%B6%E8%BE%BE%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
@@ -3421,9 +3422,9 @@
       "sources": [
         "https://mp.weixin.qq.com/s/2iEWoyR6jq3hldfKRoQLEQ",
         "https://mp.weixin.qq.com/s/Sxcd6XRz-wrjSUfLhRVS4Q",
-        "https://mp.weixin.qq.com/s/PWH6oPUB7an7-MeNJhrlMw",
         "https://mp.weixin.qq.com/s/CXvjiZxPBov8Bzlj_yISfg",
-        "https://mp.weixin.qq.com/s/d_yzv-jqsiFhvXBzqa0CNQ"
+        "https://mp.weixin.qq.com/s/PWH6oPUB7an7-MeNJhrlMw",
+        "https://mp.weixin.qq.com/s/gfPZilvgTcUJ2SETf77wTA"
       ],
       "search_url": "https://www.bing.com/search?q=%E8%81%94%E6%83%B3%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
     },
@@ -3436,10 +3437,10 @@
       "status": "已找到销售岗位",
       "sources": [
         "https://mp.weixin.qq.com/s/VZ9PmzdQ3NbDtbNMRJOEnA",
-        "https://mp.weixin.qq.com/s/gSzlua3nqmtolwjxkjBFZQ",
         "https://mp.weixin.qq.com/s/zhbOP_5J0M6QSk0uNKRFvA",
         "http://mp.weixin.qq.com/s?__biz=MzUzNDc1MDg1Ng==&mid=2247502737&idx=3&sn=3b0b70c9f4c01b85ef190f6e8c21bec1&chksm=fa8d7876cdfaf1604ed8596b94c2fc749ea235a77f63226c704dae95280033c3bf4ad1f79c3a#rd",
-        "https://mp.weixin.qq.com/s/omoA1DHcZhEaJgZZMLPylQ"
+        "https://mp.weixin.qq.com/s/omoA1DHcZhEaJgZZMLPylQ",
+        "https://mp.weixin.qq.com/s/lhRiMlfUHIoGi2gcAGoeTg"
       ],
       "search_url": "https://www.bing.com/search?q=%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
     },
@@ -3469,9 +3470,9 @@
       "sources": [
         "https://mp.weixin.qq.com/s/Chi7P0bJeTvgoO6lO85AHw",
         "https://mp.weixin.qq.com/s/fbmVnLXbD3UVMQ86VQC1FQ?scene=1&click_id=1297598467",
-        "https://mp.weixin.qq.com/s/gjLq78orT1B5dh5ocGgr-g",
         "https://mp.weixin.qq.com/s/pkuvSDUC5NaNXK_BQ7E-rw",
-        "https://mp.weixin.qq.com/s/99jVJelHnP-zEfN3mBflFA"
+        "https://mp.weixin.qq.com/s/99jVJelHnP-zEfN3mBflFA",
+        "https://mp.weixin.qq.com/s/vtCzoenFb7nzzkXt3zRwIA"
       ],
       "search_url": "https://www.bing.com/search?q=%E7%99%BE%E5%BA%A6%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
     },
@@ -3549,9 +3550,9 @@
       "sources": [
         "https://www.siemens.com/zh-cn/company/jobs/campus-recruiting/",
         "https://www.xiaohongshu.com/discovery/item/6b18b8bf000000000f029e63?app_platform=harmony&app_version=9.56.0&share_from_user_hidden=true&xsec_source=app_share&type=normal&xsec_token=CB3tkEKHKovZzLE5508WqapVOTy0Fj48qAugoo4G_T8_A=&author_share=1&share_id=c9bd1b40a3514ce89900c690ff3803e9&track_code=7cUwhyeER9u&apptime=1796782858&xhsshare=WeixinSession",
+        "https://mp.weixin.qq.com/s/ijB80FVXKXYu97ihOpuCyA",
         "https://mp.weixin.qq.com/s/SroVrQit2SdGpfrRyKkJnw",
-        "https://mp.weixin.qq.com/s/RQKxintegJ1r8mgOPPcM5A",
-        "https://mp.weixin.qq.com/s/ijB80FVXKXYu97ihOpuCyA"
+        "https://mp.weixin.qq.com/s/RQKxintegJ1r8mgOPPcM5A"
       ],
       "search_url": "https://www.bing.com/search?q=%E8%A5%BF%E9%97%A8%E5%AD%90%202027%20%E6%A0%A1%E5%9B%AD%E6%8B%9B%E8%81%98%20%E9%94%80%E5%94%AE%20%E5%AE%A2%E6%88%B7%E7%BB%8F%E7%90%86%20%E6%9C%AC%E7%A7%91"
     },
