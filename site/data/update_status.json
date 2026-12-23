@@ -1,14 +1,9 @@
 {
-  "updated_date": "2026-12-22",
-  "active_jobs": 179,
-  "today_added": 6,
+  "updated_date": "2026-12-23",
+  "active_jobs": 181,
+  "today_added": 3,
   "source_counts": {
     "cadg": {
-      "discovered": 0,
-      "included": 0,
-      "excluded": 0
-    },
-    "biad": {
       "discovered": 0,
       "included": 0,
       "excluded": 0
@@ -38,6 +33,11 @@
       "included": 0,
       "excluded": 0
     },
+    "zju": {
+      "discovered": 0,
+      "included": 0,
+      "excluded": 0
+    },
     "chinaconstruction": {
       "discovered": 0,
       "included": 0,
@@ -49,14 +49,14 @@
       "excluded": 38
     },
     "bucea": {
-      "discovered": 142,
+      "discovered": 134,
       "included": 6,
-      "excluded": 136
+      "excluded": 128
     },
     "guopinleida": {
-      "discovered": 8083,
-      "included": 164,
-      "excluded": 7919
+      "discovered": 8137,
+      "included": 166,
+      "excluded": 7971
     }
   }
 }
