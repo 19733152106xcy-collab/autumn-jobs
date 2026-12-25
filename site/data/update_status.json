@@ -1,5 +1,5 @@
 {
-  "updated_date": "2026-12-24",
+  "updated_date": "2026-12-25",
   "active_jobs": 181,
   "today_added": 1,
   "source_counts": {
@@ -49,14 +49,14 @@
       "excluded": 38
     },
     "bucea": {
-      "discovered": 135,
+      "discovered": 133,
       "included": 6,
-      "excluded": 129
+      "excluded": 127
     },
     "guopinleida": {
-      "discovered": 8214,
+      "discovered": 8200,
       "included": 166,
-      "excluded": 8048
+      "excluded": 8034
     }
   }
 }

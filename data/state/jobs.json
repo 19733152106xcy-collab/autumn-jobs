@@ -6321,72 +6321,6 @@
     "status": "active"
   },
   {
-    "fingerprint": "096beca7eeb1c2dad94152fa5d2f1763c99093ce73319cb9382d9ee5bac2e56e",
-    "source_id": "guopinleida",
-    "source_job_id": "e8921cec-dae3-4d53-b9cd-6596a651ad74",
-    "company": "锦泓时装集团",
-    "title": "锦泓时装集团2027届校园招聘焕新启幕",
-    "location": [
-      "上海",
-      "北京",
-      "南京",
-      "嘉兴",
-      "成都",
-      "深圳",
-      "西安",
-      "重庆"
-    ],
-    "deadline": null,
-    "publish_date": "2026-09-15",
-    "first_seen": "2026-09-19",
-    "category": "展陈设计",
-    "match_level": "A",
-    "job_group": "architecture",
-    "priority_rank": 2,
-    "priority_label": "值得投",
-    "match_reasons": [
-      "展陈设计"
-    ],
-    "requirements": {
-      "education": null,
-      "graduation_year": 2027,
-      "majors": [],
-      "experience_required": false,
-      "qualification_required": false
-    },
-    "apply_url": "https://app.mokahr.com/m/campus-recruitment/vgrass/168699?locale=zh-CN",
-    "detail_url": "https://mp.weixin.qq.com/s/rbiDuw40DfPaylg-avlN9Q",
-    "alternate_sources": [],
-    "source_type": "job_board",
-    "verification_status": "pending",
-    "source_name": "国聘雷达",
-    "official_apply_url": null,
-    "opportunity_type": "full_time",
-    "eligibility_status": "needs_confirmation",
-    "eligibility_label": "需确认",
-    "score_total": 66,
-    "score_breakdown": {
-      "compensation_platform": 22,
-      "interview_probability": 17,
-      "ability_match": 20,
-      "growth": 6,
-      "application_cost": 1
-    },
-    "salary_band": "待确认",
-    "salary_basis": "待确认",
-    "score_confidence": "低",
-    "score_summary": "信息尚不完整，先核验资格与待遇再投递",
-    "score_strengths": [
-      "专业与设计院实习经历直接匹配"
-    ],
-    "score_risks": [
-      "学历、届别或专业信息不完整",
-      "公司与待遇信息不足",
-      "投递信息仍待核验"
-    ],
-    "status": "active"
-  },
-  {
     "fingerprint": "457e7fd01a87ab1d973b3bd76ce6008a91c9cf3d2ba7ed0be2cde96a5d386e49",
     "source_id": "guopinleida",
     "source_job_id": "6620ad05-934b-42ae-b50c-e5a4cbe1d4c8",
@@ -10124,6 +10058,91 @@
     "score_risks": [
       "学历、届别或专业信息不完整",
       "待遇为公司层级估算",
+      "投递信息仍待核验"
+    ],
+    "status": "active"
+  },
+  {
+    "fingerprint": "cbe52133b300aaad1b2b13b449a9ad941b2d452557cdb07c2574d7e9619733ec",
+    "source_id": "guopinleida",
+    "source_job_id": "8a9c232f-3e3f-4f41-8e50-ab7d02409564",
+    "company": "比亚迪",
+    "title": "比亚迪2027届全球校园招聘正式启动！",
+    "location": [
+      "上海",
+      "中山",
+      "北京",
+      "南宁",
+      "合肥",
+      "商洛",
+      "常州",
+      "广州",
+      "惠州",
+      "成都",
+      "抚州",
+      "无锡",
+      "杭州",
+      "武汉",
+      "汕头",
+      "汕尾",
+      "济南",
+      "深圳",
+      "盐城",
+      "绍兴",
+      "芜湖",
+      "西安",
+      "贵阳",
+      "郑州",
+      "重庆",
+      "长沙",
+      "阜阳",
+      "韶关"
+    ],
+    "deadline": null,
+    "publish_date": "2026-08-18",
+    "first_seen": "2026-12-25",
+    "category": "不限专业优质岗",
+    "match_level": "C",
+    "job_group": "other",
+    "priority_rank": 3,
+    "priority_label": "跨行尝试",
+    "match_reasons": [
+      "专业不限",
+      "头部企业或外企"
+    ],
+    "requirements": {
+      "education": null,
+      "graduation_year": 2027,
+      "majors": [],
+      "experience_required": false,
+      "qualification_required": false
+    },
+    "apply_url": "https://job.byd.com",
+    "detail_url": "https://mp.weixin.qq.com/s/35DTQ25IevkYAtlrtLIODQ",
+    "alternate_sources": [],
+    "source_type": "job_board",
+    "verification_status": "pending",
+    "source_name": "国聘雷达",
+    "official_apply_url": null,
+    "opportunity_type": "full_time",
+    "eligibility_status": "needs_confirmation",
+    "eligibility_label": "需确认",
+    "score_total": 49,
+    "score_breakdown": {
+      "compensation_platform": 22,
+      "interview_probability": 9,
+      "ability_match": 11,
+      "growth": 6,
+      "application_cost": 1
+    },
+    "salary_band": "待确认",
+    "salary_basis": "待确认",
+    "score_confidence": "低",
+    "score_summary": "信息尚不完整，先核验资格与待遇再投递",
+    "score_strengths": [],
+    "score_risks": [
+      "学历、届别或专业信息不完整",
+      "公司与待遇信息不足",
       "投递信息仍待核验"
     ],
     "status": "active"
